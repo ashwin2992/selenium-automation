@@ -1,0 +1,9 @@
+DemoPackage\DataProvider.class
+RestAssured\RestAssured_Get_Request.class
+DemoPackage\TestNGDemoB.class
+RestAssured\Utility.class
+SeleniumSingleton\WebDriverManager.class
+DemoPackage\TestNGDemoA.class
+SeleniumSingleton\AppTest.class
+DemoPackage\CheckboxSelenium.class
+RestAssured\RestAssured_POST_Request.class

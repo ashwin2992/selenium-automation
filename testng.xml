@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<!-- Setting parallel to "tests" runs each <test> block in a separate thread -->
+<suite name="Regression Suite" parallel="tests" thread-count="6">
+
+    <!-- Test Block for Chrome -->
+    <test name="Chrome Test 1">
+        <parameter name="browser" value="chrome" />
+        <classes>
+            <class name="SeleniumSingleton.AppTest" />
+        </classes>
+    </test>
+
+    <!-- Test Block for Firefox -->
+    <test name="Firefox Test 1">
+        <parameter name="browser" value="firefox" />
+        <classes>
+            <class name="SeleniumSingleton.AppTest" />
+        </classes>
+    </test>
+
+    <!-- Test Block for Edge -->
+    <test name="Edge Test 1">
+        <parameter name="browser" value="edge" />
+        <classes>
+            <class name="SeleniumSingleton.AppTest" />
+        </classes>
+    </test>
+
+</suite>
